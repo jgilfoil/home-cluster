@@ -4,3 +4,4 @@ kind: Kustomization
 resources:
 - ./namespace.yaml
 - ./discordbot/ks.yaml
+- ./indexer/ks.yaml
