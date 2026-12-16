@@ -3,5 +3,5 @@
 apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 resources:
-  - ./helmrelease.yaml
+  # Retain the existing claim and backups after retiring Open WebUI.
   - ../../../../templates/volsync-basic
